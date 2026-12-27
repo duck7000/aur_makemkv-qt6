@@ -1,7 +1,7 @@
 Personal Mirror for makemkv-qt6 when makemkv.com is unreachable
 
 First install all dependencies:<br>
-yay -S expat ffmpeg glibc hicolor-icon-theme libgcc libstdc++ openssl qt6-base zlib
+yay -S expat ffmpeg glibc hicolor-icon-theme libgcc libstdc++ openssl qt6-base zlib<br>
 Optional dependency:<br>
 qt6-wayland (for wayland sessions)
 
